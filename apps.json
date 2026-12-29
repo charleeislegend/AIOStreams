@@ -1,0 +1,23 @@
+{
+  "packages": [
+    {
+      "id": "io.github.viren070.aiostreams",
+      "title": "AIOStreams",
+      "iconUri": "https://raw.githubusercontent.com/charleeislegend/AIOStreams/main/packages/webos/app/largeIcon.png",
+      "shortDescription": "The AIOStreams app for LG TVs.",
+      "manifest": {
+        "id": "io.github.viren070.aiostreams",
+        "version": "0.18.26250",
+        "type": "native",
+        "title": "AIOStreams",
+        "iconUri": "https://raw.githubusercontent.com/charleeislegend/AIOStreams/main/packages/webos/app/largeIcon.png",
+        "sourceUrl": "https://github.com/charleeislegend/AIOStreams",
+        "rootRequired": false,
+        "ipkUrl": "https://github.com/charleeislegend/AIOStreams/releases/download/webos-nightly/aiostreams-webos-nightly.ipk",
+        "ipkHash": {
+          "sha256": "990c95b7aa0a0aee8b2dc93d247ffe1393c19a8b5437165d9d1707b36927a112"
+        }
+      }
+    }
+  ]
+}
